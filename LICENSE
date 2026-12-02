@@ -1,3 +1,30 @@
+# Repository License & Content Boundary
+
+## 1. Non-Commercial Reading Notes & Derivative Comics (Excluded from MIT)
+
+All reading notes, knowledge summaries, and four-panel comic images in this repository
+(including `README.md` and `打台灣不如騙台灣_四格漫畫/`) are personal study notes and
+non-commercial media-literacy visual adaptations inspired by:
+
+- **Title**: 《打台灣不如騙台灣：中國對台灣認知作戰的Q&A》
+- **Authors**: 沈伯洋、吳銘軒、台灣民主實驗室 (Doublethink Lab)
+- **Publisher**: 大塊文化 (Locus Publishing), June 2024
+
+These materials are **NOT** covered by the MIT License below:
+- They are shared strictly for non-commercial personal learning and public media-literacy
+  discussion, and are **not** a substitute for the original book.
+- All rights to the original book's text, structure, and concepts belong to the original
+  authors and Locus Publishing (大塊文化).
+- Commercial use, paid redistribution, or further derivative distribution without prior
+  authorization from the original rights holders is prohibited.
+
+---
+
+## 2. Software / Tooling / Scripts (MIT License)
+
+Any original code, automation scripts, or repository tooling authored by the repository
+maintainer are licensed under the MIT License below:
+
 MIT License
 
 Copyright (c) 2026 Will Shen
